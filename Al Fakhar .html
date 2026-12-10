@@ -1,0 +1,1613 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Fakhar Visa Services (SMC-Private) Limited | Visa, Flights & Umrah</title>
+    <meta name="description" content="SECP & FBR Registered Travel & Visa Consultancy in Karachi, Pakistan. International & Domestic Flights, GCC & Worldwide Visit Visas, Umrah Packages, Hotel Reservations & Visa File Preparation.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brandNavy: '#0B1E45',
+                        brandDark: '#071430',
+                        brandBlue: '#1B6EC2',
+                        brandSky: '#0095D9',
+                        brandCrimson: '#A61C5E',
+                        brandGold: '#D4AF37',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom animations and corporate styling */
+        .hero-gradient {
+            background: linear-gradient(135deg, #071430 0%, #0B1E45 55%, #154C91 100%);
+        }
+        .card-lift {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .card-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(11, 30, 69, 0.12), 0 8px 10px -6px rgba(11, 30, 69, 0.06);
+        }
+        .nav-link-active {
+            color: #1B6EC2;
+            background-color: #EFF6FF;
+            font-weight: 700;
+        }
+        .page-section {
+            display: none;
+            animation: fadeIn 0.3s ease-in-out;
+        }
+        .page-section.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes pulse-wa {
+            0% { transform: scale(0.95); opacity: 0.75; }
+            70% { transform: scale(1.3); opacity: 0; }
+            100% { transform: scale(1.3); opacity: 0; }
+        }
+        .wa-ring::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 9999px;
+            background-color: #25D366;
+            animation: pulse-wa 2s infinite;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brandBlue selection:text-white">
+
+    <!-- ==================== TOP CREDENTIAL & CONTACT BAR ==================== -->
+    <div class="bg-brandDark text-slate-200 text-xs border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap items-center gap-4">
+                <span class="inline-flex items-center gap-1.5 text-brandGold font-semibold">
+                    <i class="fa-solid fa-shield-check"></i> SECP Reg No: 0271734
+                </span>
+                <span class="hidden sm:inline text-slate-600">|</span>
+                <span class="inline-flex items-center gap-1.5 text-sky-300 font-medium">
+                    <i class="fa-solid fa-file-invoice"></i> FBR NTN: F261199 (CTO Karachi)
+                </span>
+                <span class="hidden lg:inline text-slate-600">|</span>
+                <span class="hidden lg:inline-flex items-center gap-1.5 text-slate-300">
+                    <i class="fa-solid fa-location-dot text-brandCrimson"></i> P/60, 2nd Floor, Federal B Area, Block 5, Karachi
+                </span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:+923049842925" class="hover:text-white font-semibold inline-flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-emerald-400"></i> +92 304 9842925
+                </a>
+                <a href="tel:+923049841791" class="hidden sm:inline-flex hover:text-white font-semibold items-center gap-1.5">
+                    <i class="fa-brands fa-whatsapp text-emerald-400"></i> +92 304 9841791
+                </a>
+                <a href="mailto:Fakhar.eth@gmail.com" class="hidden md:inline-flex hover:text-white items-center gap-1.5">
+                    <i class="fa-solid fa-envelope text-sky-400"></i> Fakhar.eth@gmail.com
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== STICKY HEADER & 7-PAGE NAVIGATION ==================== -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Custom Brand SVG Logo + Text (Exact Match to Business Card) -->
+                <button onclick="navigateTo('home')" class="flex items-center gap-2.5 text-left group focus:outline-none">
+                    <!-- Custom Globe & Plane Swoosh SVG -->
+                    <svg class="w-14 h-12 shrink-0" viewBox="0 0 120 95" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="globeGrad" x1="15" y1="20" x2="75" y2="80" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#00A8E8"/>
+                                <stop offset="100%" stop-color="#1B4F9C"/>
+                            </linearGradient>
+                            <linearGradient id="swooshGrad" x1="5" y1="65" x2="105" y2="15" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#A61C5E"/>
+                                <stop offset="50%" stop-color="#5B2C83"/>
+                                <stop offset="100%" stop-color="#0095D9"/>
+                            </linearGradient>
+                        </defs>
+                        <!-- Wireframe Globe -->
+                        <circle cx="44" cy="52" r="27" stroke="url(#globeGrad)" stroke-width="2.6" fill="#F0F9FF"/>
+                        <ellipse cx="44" cy="52" rx="13" ry="27" stroke="url(#globeGrad)" stroke-width="2"/>
+                        <line x1="44" y1="25" x2="44" y2="79" stroke="url(#globeGrad)" stroke-width="2"/>
+                        <line x1="17" y1="52" x2="71" y2="52" stroke="url(#globeGrad)" stroke-width="2"/>
+                        <path d="M21 39C35 43 53 43 67 39" stroke="url(#globeGrad)" stroke-width="1.8" stroke-linecap="round"/>
+                        <path d="M21 65C35 61 53 61 67 65" stroke="url(#globeGrad)" stroke-width="1.8" stroke-linecap="round"/>
+                        <!-- Crimson-to-Blue Swooshing Orbit -->
+                        <path d="M12 56C6 73 28 84 62 63C76 54 88 41 96 29" stroke="url(#swooshGrad)" stroke-width="5" stroke-linecap="round"/>
+                        <path d="M10 62C14 82 42 82 78 49" stroke="#A61C5E" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+                        <!-- Flying Airplane -->
+                        <g transform="translate(86, 12) rotate(-25)">
+                            <path d="M22 10L4 3L7 10L0 12L7 14L4 21L22 14L29 14C31 14 32 13 32 12C32 11 31 10 29 10L22 10Z" fill="url(#swooshGrad)"/>
+                        </g>
+                    </svg>
+
+                    <div>
+                        <div class="flex items-center gap-1.5">
+                            <span class="font-heading font-extrabold text-lg sm:text-xl text-[#1B6EC2] tracking-tight leading-none">
+                                Al Fakhar Visa Services
+                            </span>
+                            <span class="hidden xl:inline-block text-[10px] font-bold text-brandNavy leading-tight border-l border-slate-300 pl-1.5">
+                                (SMC-Private)<br>Limited
+                            </span>
+                        </div>
+                        <span class="text-[10px] font-bold tracking-[0.2em] text-slate-500 uppercase block mt-1">
+                            VISA &amp; TRAVEL SERVICES
+                        </span>
+                    </div>
+                </button>
+
+                <!-- Desktop 7-Page Navigation Links -->
+                <nav class="hidden lg:flex items-center space-x-1">
+                    <button onclick="navigateTo('home')" data-nav="home" class="nav-btn nav-link-active px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brandBlue hover:bg-slate-100 transition-colors">Home</button>
+                    <button onclick="navigateTo('visas')" data-nav="visas" class="nav-btn px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brandBlue hover:bg-slate-100 transition-colors">Visa Services</button>
+                    <button onclick="navigateTo('flights')" data-nav="flights" class="nav-btn px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brandBlue hover:bg-slate-100 transition-colors">Flights &amp; Tickets</button>
+                    <button onclick="navigateTo('umrah')" data-nav="umrah" class="nav-btn px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brandBlue hover:bg-slate-100 transition-colors">Umrah Packages</button>
+                    <button onclick="navigateTo('holidays')" data-nav="holidays" class="nav-btn px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brandBlue hover:bg-slate-100 transition-colors">Hotels &amp; Tours</button>
+                    <button onclick="navigateTo('about')" data-nav="about" class="nav-btn px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brandBlue hover:bg-slate-100 transition-colors">About &amp; SECP</button>
+                    <button onclick="navigateTo('contact')" data-nav="contact" class="nav-btn px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brandBlue hover:bg-slate-100 transition-colors">Contact</button>
+                </nav>
+
+                <!-- Quick Quote CTA -->
+                <div class="hidden sm:flex items-center gap-2">
+                    <button onclick="openBookingModal('General Travel & Visa Consultation', 'Tell us your destination or ticket requirements')" class="bg-brandNavy hover:bg-brandBlue text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl shadow-sm transition-all flex items-center gap-2">
+                        <i class="fa-solid fa-headset text-brandGold"></i>
+                        <span>Get Instant Quote</span>
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <button id="mobile-toggle" class="lg:hidden p-2 rounded-xl text-brandNavy hover:bg-slate-100">
+                    <i id="mobile-toggle-icon" class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-drawer" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-1.5 shadow-xl">
+            <button onclick="navigateTo('home')" class="block w-full text-left px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-brandBlue">1. Home</button>
+            <button onclick="navigateTo('visas')" class="block w-full text-left px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-brandBlue">2. Visa Services &amp; Countries</button>
+            <button onclick="navigateTo('flights')" class="block w-full text-left px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-brandBlue">3. Flights &amp; Airlines</button>
+            <button onclick="navigateTo('umrah')" class="block w-full text-left px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-brandBlue">4. Umrah Packages</button>
+            <button onclick="navigateTo('holidays')" class="block w-full text-left px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-brandBlue">5. Hotels, Tours &amp; Bus Tickets</button>
+            <button onclick="navigateTo('about')" class="block w-full text-left px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-brandBlue">6. About &amp; SECP/FBR Verification</button>
+            <button onclick="navigateTo('contact')" class="block w-full text-left px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-brandBlue">7. Contact &amp; Office Location</button>
+        </div>
+    </header>
+
+    <!-- ========================================================================= -->
+    <!-- PAGE 1: HOME                                                              -->
+    <!-- ========================================================================= -->
+    <main id="page-home" class="page-section active">
+        <!-- Hero & Interactive Multi-Service Booking Search Box (Inspired by Screenshot) -->
+        <section class="hero-gradient text-white pt-10 pb-24 relative overflow-hidden">
+            <div class="absolute -right-24 -top-24 w-96 h-96 bg-brandSky/20 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -left-24 bottom-0 w-96 h-96 bg-brandCrimson/20 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <!-- Top Hero Headline -->
+                <div class="text-center max-w-3xl mx-auto mb-8">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-xs font-semibold text-sky-200 mb-4">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                        <span>SECP &amp; FBR Registered Travel &amp; Visa Consultancy • Karachi, Pakistan</span>
+                    </div>
+                    <h1 class="font-heading font-extrabold text-3xl sm:text-5xl leading-tight">
+                        Your Trusted Gateway to <span class="text-sky-300">Global Visas</span>, <span class="text-brandGold">Flights</span> &amp; <span class="text-emerald-300">Umrah</span>
+                    </h1>
+                    <p class="text-slate-200 text-sm sm:text-base mt-3">
+                        Al Fakhar Visa Services (SMC-Private) Limited — Offering International &amp; Domestic Flight Tickets, GCC &amp; Worldwide Visit Visas, Umrah Packages, Hotel Reservations, and Expert Visa File Preparation.
+                    </p>
+                </div>
+
+                <!-- Interactive Booking Search Widget (Exact Style of Screenshot) -->
+                <div class="max-w-5xl mx-auto">
+                    <!-- Service Category Icons Row -->
+                    <div class="flex items-center justify-center gap-2 sm:gap-5 mb-5 overflow-x-auto pb-1">
+                        <button onclick="setSearchTab('Flights', this)" class="search-cat-btn flex flex-col items-center gap-1.5 min-w-[74px] group">
+                            <div class="w-14 h-14 rounded-2xl bg-white text-brandNavy flex items-center justify-center shadow-lg transition-all">
+                                <i class="fa-solid fa-plane-departure text-xl"></i>
+                            </div>
+                            <span class="text-xs font-bold text-white">Flights</span>
+                        </button>
+                        <button onclick="setSearchTab('Visas', this)" class="search-cat-btn flex flex-col items-center gap-1.5 min-w-[74px] group">
+                            <div class="w-14 h-14 rounded-2xl bg-white/15 hover:bg-white/25 text-white border border-white/15 flex items-center justify-center transition-all">
+                                <i class="fa-solid fa-passport text-xl"></i>
+                            </div>
+                            <span class="text-xs font-semibold text-slate-200">Visas</span>
+                        </button>
+                        <button onclick="setSearchTab('Umrah', this)" class="search-cat-btn flex flex-col items-center gap-1.5 min-w-[74px] group">
+                            <div class="w-14 h-14 rounded-2xl bg-white/15 hover:bg-white/25 text-white border border-white/15 flex items-center justify-center transition-all">
+                                <i class="fa-solid fa-kaaba text-xl"></i>
+                            </div>
+                            <span class="text-xs font-semibold text-slate-200">Umrah</span>
+                        </button>
+                        <button onclick="setSearchTab('Hotels', this)" class="search-cat-btn flex flex-col items-center gap-1.5 min-w-[74px] group">
+                            <div class="w-14 h-14 rounded-2xl bg-white/15 hover:bg-white/25 text-white border border-white/15 flex items-center justify-center transition-all">
+                                <i class="fa-solid fa-hotel text-xl"></i>
+                            </div>
+                            <span class="text-xs font-semibold text-slate-200">Hotels</span>
+                        </button>
+                        <button onclick="setSearchTab('Packages', this)" class="search-cat-btn flex flex-col items-center gap-1.5 min-w-[74px] group">
+                            <div class="w-14 h-14 rounded-2xl bg-white/15 hover:bg-white/25 text-white border border-white/15 flex items-center justify-center transition-all">
+                                <i class="fa-solid fa-umbrella-beach text-xl"></i>
+                            </div>
+                            <span class="text-xs font-semibold text-slate-200">Packages</span>
+                        </button>
+                    </div>
+
+                    <!-- White Search Card -->
+                    <div class="bg-white rounded-3xl p-5 sm:p-7 text-slate-800 shadow-2xl border border-slate-100">
+                        <!-- Trip Type Tabs -->
+                        <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-slate-100">
+                            <div class="inline-flex bg-slate-100 p-1 rounded-xl">
+                                <button type="button" onclick="setTripType(this)" class="trip-type-btn bg-white text-brandBlue font-bold text-xs sm:text-sm px-4 py-2 rounded-lg shadow-sm">One way</button>
+                                <button type="button" onclick="setTripType(this)" class="trip-type-btn text-slate-600 font-semibold text-xs sm:text-sm px-4 py-2 rounded-lg hover:text-brandNavy">Return</button>
+                                <button type="button" onclick="setTripType(this)" class="trip-type-btn text-slate-600 font-semibold text-xs sm:text-sm px-4 py-2 rounded-lg hover:text-brandNavy">Multi-city</button>
+                            </div>
+                            <span id="active-search-badge" class="text-xs font-bold uppercase tracking-wider text-brandCrimson bg-pink-50 px-3 py-1 rounded-full">
+                                Searching: Flights
+                            </span>
+                        </div>
+
+                        <!-- Search Inputs Grid -->
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-3 items-center">
+                            <!-- Flying From -->
+                            <div class="md:col-span-4 relative">
+                                <label class="block text-[11px] font-bold uppercase text-slate-400 mb-1">Flying From / Origin</label>
+                                <div class="flex items-center border border-slate-300 rounded-xl px-3.5 py-3 focus-within:border-brandBlue focus-within:ring-2 focus-within:ring-blue-100">
+                                    <i class="fa-solid fa-location-dot text-brandBlue mr-2.5"></i>
+                                    <input id="search-from" type="text" value="Karachi (KHI)" placeholder="City or Airport" class="w-full text-sm font-semibold text-slate-800 focus:outline-none">
+                                </div>
+                            </div>
+
+                            <!-- Swap Button -->
+                            <div class="md:col-span-1 flex justify-center md:pt-5">
+                                <button type="button" onclick="swapLocations()" title="Swap Cities" class="w-10 h-10 rounded-full border border-slate-200 bg-slate-50 hover:bg-blue-50 text-brandBlue flex items-center justify-center shadow-sm transition-transform active:rotate-180">
+                                    <i class="fa-solid fa-right-left"></i>
+                                </button>
+                            </div>
+
+                            <!-- Flying To -->
+                            <div class="md:col-span-4">
+                                <label class="block text-[11px] font-bold uppercase text-slate-400 mb-1">Flying To / Destination</label>
+                                <div class="flex items-center border border-slate-300 rounded-xl px-3.5 py-3 focus-within:border-brandBlue focus-within:ring-2 focus-within:ring-blue-100">
+                                    <i class="fa-solid fa-plane-arrival text-brandCrimson mr-2.5"></i>
+                                    <input id="search-to" type="text" value="Dubai (DXB)" placeholder="Destination Country or City" class="w-full text-sm font-semibold text-slate-800 focus:outline-none">
+                                </div>
+                            </div>
+
+                            <!-- Departure Date -->
+                            <div class="md:col-span-3">
+                                <label class="block text-[11px] font-bold uppercase text-slate-400 mb-1">Departure Date</label>
+                                <div class="flex items-center border border-slate-300 rounded-xl px-3.5 py-3 focus-within:border-brandBlue">
+                                    <i class="fa-regular fa-calendar text-brandBlue mr-2.5"></i>
+                                    <input id="search-date" type="date" class="w-full text-sm font-semibold text-slate-800 focus:outline-none">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bottom Row: Travellers, Class, Direct Checkbox & Search Button -->
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-3 items-center mt-3">
+                            <div class="md:col-span-3">
+                                <div class="flex items-center border border-slate-300 rounded-xl px-3.5 py-3">
+                                    <i class="fa-solid fa-user-group text-slate-500 mr-2.5"></i>
+                                    <select id="search-travellers" class="w-full text-sm font-semibold text-slate-800 bg-transparent focus:outline-none">
+                                        <option>1 Traveller</option>
+                                        <option>2 Travellers</option>
+                                        <option>3 Travellers</option>
+                                        <option>4+ Family / Group</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="md:col-span-3">
+                                <div class="flex items-center border border-slate-300 rounded-xl px-3.5 py-3">
+                                    <i class="fa-solid fa-couch text-slate-500 mr-2.5"></i>
+                                    <select id="search-class" class="w-full text-sm font-semibold text-slate-800 bg-transparent focus:outline-none">
+                                        <option>Economy Class</option>
+                                        <option>Premium Economy</option>
+                                        <option>Business Class</option>
+                                        <option>First Class</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="md:col-span-3 flex items-center px-2">
+                                <label class="inline-flex items-center gap-2 text-xs font-semibold text-slate-600 cursor-pointer">
+                                    <input type="checkbox" class="rounded text-brandBlue focus:ring-brandBlue w-4 h-4">
+                                    <span>Direct flights / Fast-track visa</span>
+                                </label>
+                            </div>
+                            <div class="md:col-span-3">
+                                <button type="button" onclick="triggerSearchQuote()" class="w-full bg-brandBlue hover:bg-brandNavy text-white font-bold text-sm py-3.5 px-5 rounded-xl shadow-lg shadow-blue-900/20 transition-all flex items-center justify-center gap-2">
+                                    <i class="fa-solid fa-magnifying-glass"></i>
+                                    <span>Search &amp; Get Fare</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Flights to Popular International Destinations (Matching Screenshot Cards & PKR Fares) -->
+        <section class="py-16 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-brandBlue">Best Airfare Deals</span>
+                        <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-brandNavy mt-1">
+                            Flights to Popular International Destinations
+                        </h2>
+                    </div>
+                    <button onclick="navigateTo('flights')" class="text-sm font-bold text-brandBlue hover:text-brandNavy inline-flex items-center gap-1.5">
+                        View All Flight Routes <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- 8-Card International Destination Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Dubai -->
+                    <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm card-lift flex flex-col justify-between">
+                        <div>
+                            <div class="h-44 overflow-hidden relative">
+                                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=600&q=80" alt="Dubai UAE" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x400/0B1E45/FFFFFF?text=Dubai+UAE'">
+                                <span class="absolute top-3 right-3 bg-emerald-600 text-white text-[11px] font-bold px-2.5 py-1 rounded-full">Non Stop</span>
+                            </div>
+                            <div class="p-5">
+                                <h3 class="font-heading font-bold text-lg text-brandNavy">Dubai, UAE</h3>
+                                <p class="text-xs text-slate-500 mt-0.5">1h 30m • Non Stop • Visa + Ticket Available</p>
+                                <div class="mt-4 pt-3 border-t border-slate-100 flex items-end justify-between">
+                                    <div>
+                                        <span class="text-[11px] text-slate-400 block">Starting From</span>
+                                        <span class="font-heading font-extrabold text-lg text-brandNavy">44,131 PKR</span>
+                                    </div>
+                                    <button onclick="openBookingModal('Dubai Flight & Visa Deal', 'Starting From 44,131 PKR (1h 30m Non-Stop)')" class="bg-blue-50 hover:bg-brandBlue text-brandBlue hover:text-white text-xs font-bold px-3.5 py-2 rounded-xl transition-colors">
+                                        Book Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Baku -->
+                    <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm card-lift flex flex-col justify-between">
+                        <div>
+                            <div class="h-44 overflow-hidden relative">
+                                <img src="https://images.unsplash.com/photo-1596306499317-8490232098fa?auto=format&fit=crop&w=600&q=80" alt="Baku Azerbaijan" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x400/0B1E45/FFFFFF?text=Baku+Azerbaijan'">
+                                <span class="absolute top-3 right-3 bg-brandBlue text-white text-[11px] font-bold px-2.5 py-1 rounded-full">E-Visa Ready</span>
+                            </div>
+                            <div class="p-5">
+                                <h3 class="font-heading font-bold text-lg text-brandNavy">Baku, Azerbaijan</h3>
+                                <p class="text-xs text-slate-500 mt-0.5">4h 30m • 1 Stop • Tour Packages Available</p>
+                                <div class="mt-4 pt-3 border-t border-slate-100 flex items-end justify-between">
+                                    <div>
+                                        <span class="text-[11px] text-slate-400 block">Starting From</span>
+                                        <span class="font-heading font-extrabold text-lg text-brandNavy">104,395 PKR</span>
+                                    </div>
+                                    <button onclick="openBookingModal('Baku Azerbaijan Flight & E-Visa', 'Starting From 104,395 PKR (4h 30m)')" class="bg-blue-50 hover:bg-brandBlue text-brandBlue hover:text-white text-xs font-bold px-3.5 py-2 rounded-xl transition-colors">
+                                        Book Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Istanbul -->
+                    <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm card-lift flex flex-col justify-between">
+                        <div>
+                            <div class="h-44 overflow-hidden relative">
+                                <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=600&q=80" alt="Istanbul Turkey" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x400/0B1E45/FFFFFF?text=Istanbul+Turkey'">
+                                <span class="absolute top-3 right-3 bg-brandNavy text-white text-[11px] font-bold px-2.5 py-1 rounded-full">Popular</span>
+                            </div>
+                            <div class="p-5">
+                                <h3 class="font-heading font-bold text-lg text-brandNavy">Istanbul, Turkey</h3>
+                                <p class="text-xs text-slate-500 mt-0.5">8h 20m • 1 Stop • Sticker &amp; E-Visa Support</p>
+                                <div class="mt-4 pt-3 border-t border-slate-100 flex items-end justify-between">
+                                    <div>
+                                        <span class="text-[11px] text-slate-400 block">Starting From</span>
+                                        <span class="font-heading font-extrabold text-lg text-brandNavy">100,412 PKR</span>
+                                    </div>
+                                    <button onclick="openBookingModal('Istanbul Turkey Flight & Visa', 'Starting From 100,412 PKR (8h 20m)')" class="bg-blue-50 hover:bg-brandBlue text-brandBlue hover:text-white text-xs font-bold px-3.5 py-2 rounded-xl transition-colors">
+                                        Book Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Maldives -->
+                    <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm card-lift flex flex-col justify-between">
+                        <div>
+                            <div class="h-44 overflow-hidden relative">
+                                <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=600&q=80" alt="Maldives" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x400/0B1E45/FFFFFF?text=Maldives'">
+                                <span class="absolute top-3 right-3 bg-brandCrimson text-white text-[11px] font-bold px-2.5 py-1 rounded-full">Honeymoon</span>
+                            </div>
+                            <div class="p-5">
+                                <h3 class="font-heading font-bold text-lg text-brandNavy">Maldives</h3>
+                                <p class="text-xs text-slate-500 mt-0.5">11h 20m • 1 Stop • Resort Packages</p>
+                                <div class="mt-4 pt-3 border-t border-slate-100 flex items-end justify-between">
+                                    <div>
+                                        <span class="text-[11px] text-slate-400 block">Starting From</span>
+                                        <span class="font-heading font-extrabold text-lg text-brandNavy">100,880 PKR</span>
+                                    </div>
+                                    <button onclick="openBookingModal('Maldives Flight & Resort Package', 'Starting From 100,880 PKR')" class="bg-blue-50 hover:bg-brandBlue text-brandBlue hover:text-white text-xs font-bold px-3.5 py-2 rounded-xl transition-colors">
+                                        Book Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Rome -->
+                    <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm card-lift flex flex-col justify-between">
+                        <div>
+                            <div class="h-44 overflow-hidden relative">
+                                <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=600&q=80" alt="Rome Italy" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x400/0B1E45/FFFFFF?text=Rome+Italy'">
+                                <span class="absolute top-3 right-3 bg-brandNavy text-white text-[11px] font-bold px-2.5 py-1 rounded-full">Schengen</span>
+                            </div>
+                            <div class="p-5">
+                                <h3 class="font-heading font-bold text-lg text-brandNavy">Rome, Italy</h3>
+                                <p class="text-xs text-slate-500 mt-0.5">11h 20m • 1 Stop • Schengen File Prep</p>
+                                <div class="mt-4 pt-3 border-t border-slate-100 flex items-end justify-between">
+                                    <div>
+                                        <span class="text-[11px] text-slate-400 block">Starting From</span>
+                                        <span class="font-heading font-extrabold text-lg text-brandNavy">100,812 PKR</span>
+                                    </div>
+                                    <button onclick="openBookingModal('Rome Italy Flight & Schengen File Prep', 'Starting From 100,812 PKR')" class="bg-blue-50 hover:bg-brandBlue text-brandBlue hover:text-white text-xs font-bold px-3.5 py-2 rounded-xl transition-colors">
+                                        Book Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- London -->
+                    <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm card-lift flex flex-col justify-between">
+                        <div>
+                            <div class="h-44 overflow-hidden relative">
+                                <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=600&q=80" alt="London UK" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x400/0B1E45/FFFFFF?text=London+UK'">
+                                <span class="absolute top-3 right-3 bg-brandNavy text-white text-[11px] font-bold px-2.5 py-1 rounded-full">UK Visa</span>
+                            </div>
+                            <div class="p-5">
+                                <h3 class="font-heading font-bold text-lg text-brandNavy">London, UK</h3>
+                                <p class="text-xs text-slate-500 mt-0.5">11h 45m • 1 Stop • UK Standard Visit File</p>
+                                <div class="mt-4 pt-3 border-t border-slate-100 flex items-end justify-between">
+                                    <div>
+                                        <span class="text-[11px] text-slate-400 block">Starting From</span>
+                                        <span class="font-heading font-extrabold text-lg text-brandNavy">104,128 PKR</span>
+                                    </div>
+                                    <button onclick="openBookingModal('London UK Flight & Visa Consultancy', 'Starting From 104,128 PKR')" class="bg-blue-50 hover:bg-brandBlue text-brandBlue hover:text-white text-xs font-bold px-3.5 py-2 rounded-xl transition-colors">
+                                        Book Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Paris -->
+                    <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm card-lift flex flex-col justify-between">
+                        <div>
+                            <div class="h-44 overflow-hidden relative">
+                                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=600&q=80" alt="Paris France" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x400/0B1E45/FFFFFF?text=Paris+France'">
+                                <span class="absolute top-3 right-3 bg-brandNavy text-white text-[11px] font-bold px-2.5 py-1 rounded-full">Europe</span>
+                            </div>
+                            <div class="p-5">
+                                <h3 class="font-heading font-bold text-lg text-brandNavy">Paris, France</h3>
+                                <p class="text-xs text-slate-500 mt-0.5">11h 20m • 1 Stop • Flight + Hotel Itinerary</p>
+                                <div class="mt-4 pt-3 border-t border-slate-100 flex items-end justify-between">
+                                    <div>
+                                        <span class="text-[11px] text-slate-400 block">Starting From</span>
+                                        <span class="font-heading font-extrabold text-lg text-brandNavy">118,500 PKR</span>
+                                    </div>
+                                    <button onclick="openBookingModal('Paris France Flight & Visa File', 'Starting From 118,500 PKR')" class="bg-blue-50 hover:bg-brandBlue text-brandBlue hover:text-white text-xs font-bold px-3.5 py-2 rounded-xl transition-colors">
+                                        Book Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Phuket -->
+                    <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm card-lift flex flex-col justify-between">
+                        <div>
+                            <div class="h-44 overflow-hidden relative">
+                                <img src="https://images.unsplash.com/photo-1589394815804-964ed0be2eb5?auto=format&fit=crop&w=600&q=80" alt="Phuket Thailand" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x400/0B1E45/FFFFFF?text=Phuket+Thailand'">
+                                <span class="absolute top-3 right-3 bg-emerald-600 text-white text-[11px] font-bold px-2.5 py-1 rounded-full">Holiday Deal</span>
+                            </div>
+                            <div class="p-5">
+                                <h3 class="font-heading font-bold text-lg text-brandNavy">Phuket, Thailand</h3>
+                                <p class="text-xs text-slate-500 mt-0.5">8h 20m • 1 Stop • Thailand Sticker/E-Visa</p>
+                                <div class="mt-4 pt-3 border-t border-slate-100 flex items-end justify-between">
+                                    <div>
+                                        <span class="text-[11px] text-slate-400 block">Starting From</span>
+                                        <span class="font-heading font-extrabold text-lg text-brandNavy">125,797 PKR</span>
+                                    </div>
+                                    <button onclick="openBookingModal('Phuket Thailand Flight & Visa', 'Starting From 125,797 PKR')" class="bg-blue-50 hover:bg-brandBlue text-brandBlue hover:text-white text-xs font-bold px-3.5 py-2 rounded-xl transition-colors">
+                                        Book Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- All 9 Official Business Card Services Grid -->
+        <section class="py-16 bg-white border-y border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brandCrimson">Complete Travel &amp; Visa Solutions</span>
+                    <h2 class="font-heading font-extrabold text-2xl sm:text-4xl text-brandNavy mt-1">
+                        Our Official Services
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base mt-3">
+                        Everything you need for international travel, corporate mobility, religious pilgrimages, and compliant embassy file preparation under one roof.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- 1 -->
+                    <div onclick="navigateTo('flights')" class="cursor-pointer p-6 rounded-2xl bg-slate-50 hover:bg-blue-50/70 border border-slate-200/80 transition-all group">
+                        <div class="w-12 h-12 rounded-xl bg-brandNavy text-sky-400 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+                            <i class="fa-solid fa-plane-up text-xl"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-brandNavy">International &amp; Domestic Flights Tickets</h3>
+                        <p class="text-sm text-slate-600 mt-2">Instant lowest-fare ticketing for PIA, Airblue, AirSial, Emirates, Qatar Airways, Saudia, Turkish Airlines &amp; all global carriers.</p>
+                    </div>
+                    <!-- 2 -->
+                    <div onclick="navigateTo('visas')" class="cursor-pointer p-6 rounded-2xl bg-slate-50 hover:bg-blue-50/70 border border-slate-200/80 transition-all group">
+                        <div class="w-12 h-12 rounded-xl bg-brandBlue text-white flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+                            <i class="fa-solid fa-passport text-xl"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-brandNavy">Visit Visas GCC Countries &amp; Worldwide</h3>
+                        <p class="text-sm text-slate-600 mt-2">Fast-track UAE (Dubai), Saudi Arabia, Qatar, Bahrain, Oman, Kuwait, UK, Schengen, Turkey, Baku &amp; Malaysia visit visas.</p>
+                    </div>
+                    <!-- 3 -->
+                    <div onclick="navigateTo('umrah')" class="cursor-pointer p-6 rounded-2xl bg-slate-50 hover:bg-blue-50/70 border border-slate-200/80 transition-all group">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+                            <i class="fa-solid fa-kaaba text-xl"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-brandNavy">Umrah Packages</h3>
+                        <p class="text-sm text-slate-600 mt-2">Customized Economy, Star &amp; 5-Star Haram-view Umrah packages with visa, return flights, Ziyarat &amp; private luxury transport.</p>
+                    </div>
+                    <!-- 4 -->
+                    <div onclick="navigateTo('visas')" class="cursor-pointer p-6 rounded-2xl bg-slate-50 hover:bg-blue-50/70 border border-slate-200/80 transition-all group">
+                        <div class="w-12 h-12 rounded-xl bg-brandCrimson text-white flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+                            <i class="fa-solid fa-folder-open text-xl"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-brandNavy">File Preparation</h3>
+                        <p class="text-sm text-slate-600 mt-2">Complete embassy-compliant visa file compilation, professional cover letters, day-by-day travel itineraries &amp; form filling.</p>
+                    </div>
+                    <!-- 5 -->
+                    <div onclick="navigateTo('visas')" class="cursor-pointer p-6 rounded-2xl bg-slate-50 hover:bg-blue-50/70 border border-slate-200/80 transition-all group">
+                        <div class="w-12 h-12 rounded-xl bg-brandGold text-brandNavy flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+                            <i class="fa-solid fa-file-shield text-xl"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-brandNavy">Travel Documents Advice For Visas</h3>
+                        <p class="text-sm text-slate-600 mt-2">Expert guidance on bank statements, FBR NTN/tax returns, FRC, employment letters, and embassy appointment preparation.</p>
+                    </div>
+                    <!-- 6 -->
+                    <div onclick="navigateTo('holidays')" class="cursor-pointer p-6 rounded-2xl bg-slate-50 hover:bg-blue-50/70 border border-slate-200/80 transition-all group">
+                        <div class="w-12 h-12 rounded-xl bg-sky-600 text-white flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+                            <i class="fa-solid fa-hotel text-xl"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-brandNavy">Hotel &amp; Resort Reservation</h3>
+                        <p class="text-sm text-slate-600 mt-2">Confirmed worldwide hotel &amp; resort bookings in Makkah, Madinah, Dubai, Istanbul, London, Maldives &amp; northern Pakistan.</p>
+                    </div>
+                    <!-- 7 -->
+                    <div onclick="navigateTo('flights')" class="cursor-pointer p-6 rounded-2xl bg-slate-50 hover:bg-blue-50/70 border border-slate-200/80 transition-all group">
+                        <div class="w-12 h-12 rounded-xl bg-indigo-600 text-white flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+                            <i class="fa-solid fa-briefcase text-xl"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-brandNavy">Corporate &amp; Group Travels</h3>
+                        <p class="text-sm text-slate-600 mt-2">Dedicated corporate accounts, executive business travel management, conference delegations, and family group discounts.</p>
+                    </div>
+                    <!-- 8 -->
+                    <div onclick="openBookingModal('Travel Insurance Policy', 'Schengen & Worldwide Approved Travel Medical Insurance')" class="cursor-pointer p-6 rounded-2xl bg-slate-50 hover:bg-blue-50/70 border border-slate-200/80 transition-all group">
+                        <div class="w-12 h-12 rounded-xl bg-teal-600 text-white flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+                            <i class="fa-solid fa-heart-pulse text-xl"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-brandNavy">Travel Insurance</h3>
+                        <p class="text-sm text-slate-600 mt-2">Embassy-approved Schengen, UK, USA, UAE &amp; Worldwide travel health and baggage insurance policies issued in minutes.</p>
+                    </div>
+                    <!-- 9 -->
+                    <div onclick="navigateTo('contact')" class="cursor-pointer p-6 rounded-2xl bg-slate-50 hover:bg-blue-50/70 border border-slate-200/80 transition-all group">
+                        <div class="w-12 h-12 rounded-xl bg-slate-800 text-amber-400 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+                            <i class="fa-solid fa-comments text-xl"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-brandNavy">Travel Consultation</h3>
+                        <p class="text-sm text-slate-600 mt-2">One-on-one profile evaluation and personalized route/visa strategy at our Karachi office or via WhatsApp video/call.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Payment Partners & Official Verification Strip (Inspired by Screenshot) -->
+        <section class="py-10 bg-slate-100 border-b border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div class="text-center md:text-left">
+                        <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Accepted Payment Channels</p>
+                        <div class="flex flex-wrap items-center justify-center md:justify-start gap-2.5 mt-2">
+                            <span class="px-3 py-1.5 bg-white rounded-lg border border-slate-200 font-extrabold text-xs text-[#008269]">HBL</span>
+                            <span class="px-3 py-1.5 bg-white rounded-lg border border-slate-200 font-extrabold text-xs text-[#1A1F71]">VISA</span>
+                            <span class="px-3 py-1.5 bg-white rounded-lg border border-slate-200 font-extrabold text-xs text-[#EB001B]">Mastercard</span>
+                            <span class="px-3 py-1.5 bg-white rounded-lg border border-slate-200 font-extrabold text-xs text-emerald-700">PayPak</span>
+                            <span class="px-3 py-1.5 bg-white rounded-lg border border-slate-200 font-extrabold text-xs text-rose-600">JazzCash</span>
+                            <span class="px-3 py-1.5 bg-white rounded-lg border border-slate-200 font-extrabold text-xs text-emerald-600">Easypaisa</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4 bg-white px-5 py-3.5 rounded-2xl border border-slate-200 shadow-sm">
+                        <div class="w-10 h-10 rounded-xl bg-brandNavy text-brandGold flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-certificate text-lg"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-bold text-brandNavy">100% Registered Corporate Entity</p>
+                            <p class="text-[11px] text-slate-500">SECP Inc. No: <strong>0271734</strong> • FBR Reg No: <strong>F261199</strong></p>
+                        </div>
+                        <button onclick="navigateTo('about')" class="text-xs font-bold text-brandBlue hover:underline ml-2">Verify &rarr;</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========================================================================= -->
+    <!-- PAGE 2: VISA SERVICES (COUNTRIES & FILE PREPARATION)                      -->
+    <!-- ========================================================================= -->
+    <main id="page-visas" class="page-section py-12 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-brandNavy text-white rounded-3xl p-8 sm:p-12 mb-10 relative overflow-hidden">
+                <div class="max-w-3xl relative z-10">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brandGold">GCC Countries &amp; Worldwide Visas</span>
+                    <h1 class="font-heading font-extrabold text-3xl sm:text-4xl mt-2">
+                        Visit Visas, E-Visas &amp; Embassy File Preparation
+                    </h1>
+                    <p class="text-slate-300 text-sm sm:text-base mt-3">
+                        Select your destination country below to check visa categories, processing times, and required documents—or let our experts prepare a 100% compliant visa file for you.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Region Filter Buttons -->
+            <div class="flex flex-wrap items-center gap-2 mb-8">
+                <button onclick="filterVisas('all', this)" class="visa-filter-btn bg-brandBlue text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-sm">All Countries (12)</button>
+                <button onclick="filterVisas('gcc', this)" class="visa-filter-btn bg-white text-slate-700 border border-slate-200 font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl hover:bg-slate-100">GCC Countries</button>
+                <button onclick="filterVisas('europe', this)" class="visa-filter-btn bg-white text-slate-700 border border-slate-200 font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl hover:bg-slate-100">UK &amp; Schengen Europe</button>
+                <button onclick="filterVisas('asia', this)" class="visa-filter-btn bg-white text-slate-700 border border-slate-200 font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl hover:bg-slate-100">Asia &amp; Eurasia</button>
+            </div>
+
+            <!-- Countries Grid -->
+            <div id="visa-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- UAE -->
+                <div data-region="gcc" class="visa-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm card-lift">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-3xl">🇦🇪</span>
+                        <span class="text-xs font-bold bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full">2–4 Working Days</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-brandNavy">United Arab Emirates (Dubai)</h3>
+                    <p class="text-xs text-slate-500 mt-1">30 Days / 60 Days Single &amp; Multiple Entry Visit Visa</p>
+                    <ul class="mt-4 space-y-1.5 text-xs text-slate-600 border-t border-slate-100 pt-3">
+                        <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i> Scanned Passport Copy (6 months validity)</li>
+                        <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i> White Background Photograph &amp; CNIC</li>
+                        <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i> Confirmed Return Ticket &amp; Hotel Option</li>
+                    </ul>
+                    <button onclick="openBookingModal('UAE / Dubai Visit Visa', '30 or 60 Days Express Visa Processing')" class="mt-5 w-full bg-brandNavy hover:bg-brandBlue text-white font-bold text-xs py-3 rounded-xl transition-colors">
+                        Apply UAE Visa
+                    </button>
+                </div>
+
+                <!-- Saudi Arabia -->
+                <div data-region="gcc" class="visa-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm card-lift">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-3xl">🇸🇦</span>
+                        <span class="text-xs font-bold bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full">3–5 Working Days</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-brandNavy">Saudi Arabia (KSA)</h3>
+                    <p class="text-xs text-slate-500 mt-1">Umrah Visa, Family Visit &amp; Business Visit Visa</p>
+                    <ul class="mt-4 space-y-1.5 text-xs text-slate-600 border-t border-slate-100 pt-3">
+                        <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i> Original / Scanned Passport &amp; Photo</li>
+                        <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i> Mandatory KSA Medical Insurance Included</li>
+                        <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i> E-Number &amp; MOFA Invitation Processing</li>
+                    </ul>
+                    <button onclick="openBookingModal('Saudi Arabia Visit / Umrah Visa', 'Family Visit, Business or Umrah Visa')" class="mt-5 w-full bg-brandNavy hover:bg-brandBlue text-white font-bold text-xs py-3 rounded-xl transition-colors">
+                        Apply Saudi Visa
+                    </button>
+                </div>
+
+                <!-- Qatar -->
+                <div data-region="gcc" class="visa-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm card-lift">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-3xl">🇶🇦</span>
+                        <span class="text-xs font-bold bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full">3–6 Working Days</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-brandNavy">Qatar (Hayya / Tourist)</h3>
+                    <p class="text-xs text-slate-500 mt-1">30 Days Tourist &amp; Family Visit Visa</p>
+                    <ul class="mt-4 space-y-1.5 text-xs text-slate-600 border-t border-slate-100 pt-3">
+                        <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i> Passport Bio Page &amp; Photo</li>
+                        <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i> Discover Qatar Hotel Booking Support</li>
+                        <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i> Return Flight &amp; Travel Insurance</li>
+                    </ul>
+                    <button onclick="openBookingModal('Qatar Visit / Hayya Visa', 'Tourist & Family Visit Visa Processing')" class="mt-5 w-full bg-brandNavy hover:bg-brandBlue text-white font-bold text-xs py-3 rounded-xl transition-colors">
+                        Apply Qatar Visa
+                    </button>
+                </div>
+
+                <!-- Bahrain & Oman -->
+                <div data-region="gcc" class="visa-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm card-lift">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-3xl">🇧🇭 🇴🇲</span>
+                        <span class="text-xs font-bold bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full">3–5 Working Days</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-brandNavy">Bahrain &amp; Oman E-Visas</h3>
+                    <p class="text-xs text-slate-500 mt-1">14 Days &amp; 30 Days GCC Visit E-Visas</p>
+                    <ul class="mt-4 space-y-1.5 text-xs text-slate-600 border-t border-slate-100 pt-3">
+                        <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i> Passport Copy &amp; Bank Statement</li>
+                        <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i> Hotel Reservation &amp; Return Air Ticket</li>
+                        <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i> Fast Online E-Visa Filing</li>
+                    </ul>
+                    <button onclick="openBookingModal('Bahrain / Oman E-Visa', '14 or 30 Days GCC Visit Visa')" class="mt-5 w-full bg-brandNavy hover:bg-brandBlue text-white font-bold text-xs py-3 rounded-xl transition-colors">
+                        Apply Bahrain / Oman
+                    </button>
+                </div>
+
+                <!-- United Kingdom -->
+                <div data-region="europe" class="visa-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm card-lift">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-3xl">🇬🇧</span>
+                        <span class="text-xs font-bold bg-blue-50 text-brandBlue px-3 py-1 rounded-full">Complete File Prep</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-brandNavy">United Kingdom (UK)</h3>
+                    <p class="text-xs text-slate-500 mt-1">6 Months, 2 Years &amp; 5 Years Standard Visitor Visa</p>
+                    <ul class="mt-4 space-y-1.5 text-xs text-slate-600 border-t border-slate-100 pt-3">
+                        <li><i class="fa-solid fa-check text-brandBlue mr-1.5"></i> UKVI Online Application &amp; VFS Appointment</li>
+                        <li><i class="fa-solid fa-check text-brandBlue mr-1.5"></i> Detailed Cover Letter &amp; Financial Audit</li>
+                        <li><i class="fa-solid fa-check text-brandBlue mr-1.5"></i> Tax Returns, FRC &amp; Property/Business Docs</li>
+                    </ul>
+                    <button onclick="openBookingModal('UK Standard Visitor Visa File Preparation', 'Complete UKVI Application & Documentation')" class="mt-5 w-full bg-brandNavy hover:bg-brandBlue text-white font-bold text-xs py-3 rounded-xl transition-colors">
+                        Book UK File Prep
+                    </button>
+                </div>
+
+                <!-- Schengen Countries -->
+                <div data-region="europe" class="visa-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm card-lift">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-3xl">🇪🇺</span>
+                        <span class="text-xs font-bold bg-blue-50 text-brandBlue px-3 py-1 rounded-full">29 Countries Access</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-brandNavy">Schengen Visa (France, Italy, Germany, Spain)</h3>
+                    <p class="text-xs text-slate-500 mt-1">Short-Stay Tourist &amp; Business Schengen File Preparation</p>
+                    <ul class="mt-4 space-y-1.5 text-xs text-slate-600 border-t border-slate-100 pt-3">
+                        <li><i class="fa-solid fa-check text-brandBlue mr-1.5"></i> Embassy Cover Letter &amp; Day-by-Day Itinerary</li>
+                        <li><i class="fa-solid fa-check text-brandBlue mr-1.5"></i> €30,000 Schengen Approved Travel Insurance</li>
+                        <li><i class="fa-solid fa-check text-brandBlue mr-1.5"></i> Verifiable Flight &amp; Hotel Reservations</li>
+                    </ul>
+                    <button onclick="openBookingModal('Schengen Visa File Preparation', 'France, Italy, Germany, Spain & Europe')" class="mt-5 w-full bg-brandNavy hover:bg-brandBlue text-white font-bold text-xs py-3 rounded-xl transition-colors">
+                        Book Schengen File Prep
+                    </button>
+                </div>
+
+                <!-- Turkey -->
+                <div data-region="asia" class="visa-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm card-lift">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-3xl">🇹🇷</span>
+                        <span class="text-xs font-bold bg-amber-50 text-amber-800 px-3 py-1 rounded-full">Sticker &amp; E-Visa</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-brandNavy">Turkey (Türkiye)</h3>
+                    <p class="text-xs text-slate-500 mt-1">Anatolia Sticker Visa File &amp; Conditional E-Visa</p>
+                    <ul class="mt-4 space-y-1.5 text-xs text-slate-600 border-t border-slate-100 pt-3">
+                        <li><i class="fa-solid fa-check text-amber-600 mr-1.5"></i> Bank Maintenance Letter &amp; 6-Month Statement</li>
+                        <li><i class="fa-solid fa-check text-amber-600 mr-1.5"></i> Biometric Appointment &amp; Travel Insurance</li>
+                        <li><i class="fa-solid fa-check text-amber-600 mr-1.5"></i> Instant E-Visa (if valid US/UK/Schengen visa)</li>
+                    </ul>
+                    <button onclick="openBookingModal('Turkey Visa Application', 'Sticker Visa File or E-Visa Processing')" class="mt-5 w-full bg-brandNavy hover:bg-brandBlue text-white font-bold text-xs py-3 rounded-xl transition-colors">
+                        Apply Turkey Visa
+                    </button>
+                </div>
+
+                <!-- Azerbaijan (Baku) -->
+                <div data-region="asia" class="visa-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm card-lift">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-3xl">🇦🇿</span>
+                        <span class="text-xs font-bold bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full">3 Working Days</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-brandNavy">Azerbaijan (Baku E-Visa)</h3>
+                    <p class="text-xs text-slate-500 mt-1">30 Days Single Entry ASAN E-Visa</p>
+                    <ul class="mt-4 space-y-1.5 text-xs text-slate-600 border-t border-slate-100 pt-3">
+                        <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i> Only Scanned Passport Copy Required</li>
+                        <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i> Standard (3 Days) or Urgent (3 Hours) Options</li>
+                        <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i> Baku Hotel &amp; Airport Transfer Available</li>
+                    </ul>
+                    <button onclick="openBookingModal('Azerbaijan Baku E-Visa', 'Standard or Urgent ASAN E-Visa')" class="mt-5 w-full bg-brandNavy hover:bg-brandBlue text-white font-bold text-xs py-3 rounded-xl transition-colors">
+                        Apply Baku E-Visa
+                    </button>
+                </div>
+
+                <!-- Malaysia & Thailand -->
+                <div data-region="asia" class="visa-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm card-lift">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-3xl">🇲🇾 🇹🇭</span>
+                        <span class="text-xs font-bold bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full">4–7 Working Days</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-brandNavy">Malaysia &amp; Thailand</h3>
+                    <p class="text-xs text-slate-500 mt-1">Tourist E-Visa &amp; Sticker Visa Services</p>
+                    <ul class="mt-4 space-y-1.5 text-xs text-slate-600 border-t border-slate-100 pt-3">
+                        <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i> Passport, Photo &amp; 3-Month Bank Statement</li>
+                        <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i> Return Flight &amp; Hotel Confirmation Included</li>
+                        <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i> Kuala Lumpur &amp; Phuket Tour Packages</li>
+                    </ul>
+                    <button onclick="openBookingModal('Malaysia / Thailand Visa', 'Tourist Visa & Holiday Package')" class="mt-5 w-full bg-brandNavy hover:bg-brandBlue text-white font-bold text-xs py-3 rounded-xl transition-colors">
+                        Apply Malaysia / Thailand
+                    </button>
+                </div>
+            </div>
+
+            <!-- Dedicated File Preparation & Document Advisory Banner -->
+            <div class="mt-12 bg-white rounded-3xl p-8 border border-slate-200 shadow-sm">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-8">
+                        <span class="text-xs font-bold uppercase tracking-wider text-brandCrimson">Professional Documentation Desk</span>
+                        <h2 class="font-heading font-extrabold text-2xl text-brandNavy mt-1">
+                            File Preparation &amp; Travel Documents Advice For Visas
+                        </h2>
+                        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                            Applying for USA, Canada, UK, Australia, or Schengen? Strong documentation makes the difference. Our consultants review your financial profile, draft customized cover letters, verify NADRA Family Registration Certificates (FRC), organize FBR tax returns, and arrange verifiable flight &amp; hotel itineraries.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-4 flex lg:justify-end">
+                        <button onclick="openBookingModal('Visa File Preparation & Document Advisory', 'Full Embassy File Audit & Cover Letter Drafting')" class="w-full sm:w-auto bg-brandCrimson hover:bg-brandNavy text-white font-bold text-sm px-6 py-4 rounded-xl shadow-md transition-colors">
+                            Book File Assessment &rarr;
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ========================================================================= -->
+    <!-- PAGE 3: FLIGHTS & TICKETING (DOMESTIC & INTERNATIONAL ROUTES & AIRLINES)  -->
+    <!-- ========================================================================= -->
+    <main id="page-flights" class="page-section py-12 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-r from-brandNavy to-brandBlue text-white rounded-3xl p-8 sm:p-12 mb-10">
+                <span class="text-xs font-bold uppercase tracking-widest text-sky-300">IATA &amp; Direct GDS Ticketing</span>
+                <h1 class="font-heading font-extrabold text-3xl sm:text-4xl mt-2">
+                    International &amp; Domestic Flight Tickets
+                </h1>
+                <p class="text-slate-200 text-sm sm:text-base mt-3 max-w-2xl">
+                    Competitive airfares, instant e-ticket issuance, date change support, and corporate/group fare discounts across all Pakistani and international airlines.
+                </p>
+            </div>
+
+            <!-- Popular Flight Routes (Exact Match to Screenshot Lists) -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+                <!-- Domestic Routes -->
+                <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm">
+                    <div class="flex items-center gap-3 mb-5 pb-3 border-b border-slate-100">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center">
+                            <i class="fa-solid fa-plane"></i>
+                        </div>
+                        <div>
+                            <h2 class="font-heading font-bold text-xl text-brandNavy">Popular Domestic Flight Routes</h2>
+                            <p class="text-xs text-slate-500">Click any route to request today's lowest fare</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                        <button onclick="openBookingModal('Flight Quote: Karachi to Islamabad', 'Domestic One-Way / Return Ticket')" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-blue-50 text-brandBlue font-semibold transition-colors">
+                            <span>Karachi to Islamabad</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                        <button onclick="openBookingModal('Flight Quote: Karachi to Lahore', 'Domestic One-Way / Return Ticket')" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-blue-50 text-brandBlue font-semibold transition-colors">
+                            <span>Karachi to Lahore</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                        <button onclick="openBookingModal('Flight Quote: Islamabad to Karachi', 'Domestic One-Way / Return Ticket')" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-blue-50 text-brandBlue font-semibold transition-colors">
+                            <span>Islamabad to Karachi</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                        <button onclick="openBookingModal('Flight Quote: Lahore to Islamabad', 'Domestic One-Way / Return Ticket')" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-blue-50 text-brandBlue font-semibold transition-colors">
+                            <span>Lahore to Islamabad</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                        <button onclick="openBookingModal('Flight Quote: Lahore to Karachi', 'Domestic One-Way / Return Ticket')" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-blue-50 text-brandBlue font-semibold transition-colors">
+                            <span>Lahore to Karachi</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                        <button onclick="openBookingModal('Flight Quote: Karachi to Peshawar', 'Domestic One-Way / Return Ticket')" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-blue-50 text-brandBlue font-semibold transition-colors">
+                            <span>Karachi to Peshawar</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                        <button onclick="openBookingModal('Flight Quote: Karachi to Faisalabad', 'Domestic One-Way / Return Ticket')" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-blue-50 text-brandBlue font-semibold transition-colors">
+                            <span>Karachi to Faisalabad</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                        <button onclick="openBookingModal('Flight Quote: Karachi to Skardu / Gilgit', 'Northern Areas Flight Ticket')" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-blue-50 text-brandBlue font-semibold transition-colors">
+                            <span>Karachi to Skardu</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- International Routes -->
+                <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm">
+                    <div class="flex items-center gap-3 mb-5 pb-3 border-b border-slate-100">
+                        <div class="w-10 h-10 rounded-xl bg-blue-50 text-brandBlue flex items-center justify-center">
+                            <i class="fa-solid fa-earth-americas"></i>
+                        </div>
+                        <div>
+                            <h2 class="font-heading font-bold text-xl text-brandNavy">Popular International Flight Routes</h2>
+                            <p class="text-xs text-slate-500">Click any route for instant fare &amp; baggage options</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                        <button onclick="openBookingModal('Flight Quote: Karachi to Dubai', 'International Ticket Inquiry')" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-blue-50 text-brandBlue font-semibold transition-colors">
+                            <span>Karachi to Dubai</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                        <button onclick="openBookingModal('Flight Quote: Lahore to Dubai', 'International Ticket Inquiry')" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-blue-50 text-brandBlue font-semibold transition-colors">
+                            <span>Lahore to Dubai</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                        <button onclick="openBookingModal('Flight Quote: Islamabad to Dubai', 'International Ticket Inquiry')" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-blue-50 text-brandBlue font-semibold transition-colors">
+                            <span>Islamabad to Dubai</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                        <button onclick="openBookingModal('Flight Quote: Karachi to Jeddah', 'Umrah / Visit Flight Ticket')" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-blue-50 text-brandBlue font-semibold transition-colors">
+                            <span>Karachi to Jeddah</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                        <button onclick="openBookingModal('Flight Quote: Karachi to Madinah', 'Umrah / Visit Flight Ticket')" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-blue-50 text-brandBlue font-semibold transition-colors">
+                            <span>Karachi to Madinah</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                        <button onclick="openBookingModal('Flight Quote: Karachi to Bangkok', 'International Ticket Inquiry')" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-blue-50 text-brandBlue font-semibold transition-colors">
+                            <span>Karachi to Bangkok</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                        <button onclick="openBookingModal('Flight Quote: Lahore to Beijing', 'International Ticket Inquiry')" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-blue-50 text-brandBlue font-semibold transition-colors">
+                            <span>Lahore to Beijing</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                        <button onclick="openBookingModal('Flight Quote: Karachi to Kuala Lumpur', 'International Ticket Inquiry')" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-blue-50 text-brandBlue font-semibold transition-colors">
+                            <span>Karachi to Kuala Lumpur</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                        <button onclick="openBookingModal('Flight Quote: Karachi to Abu Dhabi', 'International Ticket Inquiry')" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-blue-50 text-brandBlue font-semibold transition-colors">
+                            <span>Karachi to Abu Dhabi</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                        <button onclick="openBookingModal('Flight Quote: Lahore to New York', 'International Ticket Inquiry')" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-blue-50 text-brandBlue font-semibold transition-colors">
+                            <span>Lahore to New York</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Top Partner Airlines (Exact Match to Screenshot) -->
+            <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm">
+                <h2 class="font-heading font-extrabold text-2xl text-brandNavy mb-6">Top Partner Airlines</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Domestic Airlines</h3>
+                        <div class="flex flex-wrap gap-2.5">
+                            <span class="px-4 py-2 rounded-xl bg-blue-50 text-brandBlue font-bold text-sm">PIA</span>
+                            <span class="px-4 py-2 rounded-xl bg-blue-50 text-brandBlue font-bold text-sm">Airblue</span>
+                            <span class="px-4 py-2 rounded-xl bg-blue-50 text-brandBlue font-bold text-sm">AirSial</span>
+                            <span class="px-4 py-2 rounded-xl bg-blue-50 text-brandBlue font-bold text-sm">Serene Airways</span>
+                            <span class="px-4 py-2 rounded-xl bg-blue-50 text-brandBlue font-bold text-sm">Fly Jinnah</span>
+                            <span class="px-4 py-2 rounded-xl bg-blue-50 text-brandBlue font-bold text-sm">K2 Airways</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">International Airlines</h3>
+                        <div class="flex flex-wrap gap-2.5">
+                            <span class="px-3.5 py-2 rounded-xl bg-slate-100 text-brandNavy font-semibold text-sm">Emirates</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-slate-100 text-brandNavy font-semibold text-sm">Qatar Airways</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-slate-100 text-brandNavy font-semibold text-sm">Etihad Airways</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-slate-100 text-brandNavy font-semibold text-sm">Saudia</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-slate-100 text-brandNavy font-semibold text-sm">Fly Dubai</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-slate-100 text-brandNavy font-semibold text-sm">Air Arabia</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-slate-100 text-brandNavy font-semibold text-sm">Gulf Air</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-slate-100 text-brandNavy font-semibold text-sm">Oman Air</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-slate-100 text-brandNavy font-semibold text-sm">British Airways</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-slate-100 text-brandNavy font-semibold text-sm">Turkish Airlines</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-slate-100 text-brandNavy font-semibold text-sm">Cathay Pacific</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-slate-100 text-brandNavy font-semibold text-sm">Air China</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-slate-100 text-brandNavy font-semibold text-sm">Kenya Airways</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ========================================================================= -->
+    <!-- PAGE 4: UMRAH & ZIYARAT PACKAGES                                          -->
+    <!-- ========================================================================= -->
+    <main id="page-umrah" class="page-section py-12 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-r from-[#062C22] to-brandNavy text-white rounded-3xl p-8 sm:p-12 mb-10 relative overflow-hidden">
+                <div class="max-w-3xl">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brandGold">Sacred Pilgrimage Services</span>
+                    <h1 class="font-heading font-extrabold text-3xl sm:text-4xl mt-2">
+                        Umrah Packages (Economy, Star &amp; 5-Star Haram View)
+                    </h1>
+                    <p class="text-slate-200 text-sm sm:text-base mt-3">
+                        Complete Umrah arrangements from Karachi &amp; all across Pakistan—including Saudi Umrah Visa, Health Insurance, Return Air Tickets, Makkah &amp; Madinah Hotels, Ziyarat tours, and Haramain High-Speed Train / Luxury Bus transport.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Economy 15 Days -->
+                <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm card-lift flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full">15 Days Package</span>
+                        <h3 class="font-heading font-extrabold text-2xl text-brandNavy mt-4">Economy Umrah Package</h3>
+                        <p class="text-xs text-slate-500 mt-1">Ideal for families &amp; budget pilgrims</p>
+                        <ul class="mt-6 space-y-3 text-sm text-slate-700 border-t border-slate-100 pt-5">
+                            <li><i class="fa-solid fa-circle-check text-emerald-600 mr-2"></i> Saudi Umrah Visa &amp; Medical Insurance</li>
+                            <li><i class="fa-solid fa-circle-check text-emerald-600 mr-2"></i> 7 Nights Makkah Hotel (Shuttle Service)</li>
+                            <li><i class="fa-solid fa-circle-check text-emerald-600 mr-2"></i> 7 Nights Madinah Hotel (Markazia Area)</li>
+                            <li><i class="fa-solid fa-circle-check text-emerald-600 mr-2"></i> Jeddah Airport – Makkah – Madinah AC Bus</li>
+                            <li><i class="fa-solid fa-circle-check text-emerald-600 mr-2"></i> Holy Ziyarat in Makkah &amp; Madinah</li>
+                        </ul>
+                    </div>
+                    <button onclick="openBookingModal('15 Days Economy Umrah Package', 'Quad / Triple / Double Sharing Options')" class="mt-8 w-full bg-emerald-600 hover:bg-brandNavy text-white font-bold text-sm py-3.5 rounded-xl transition-colors">
+                        Request Economy Rate
+                    </button>
+                </div>
+
+                <!-- Silver 21 Days -->
+                <div class="bg-white rounded-2xl p-7 border-2 border-brandGold shadow-lg card-lift flex flex-col justify-between relative">
+                    <span class="absolute -top-3.5 right-6 bg-brandGold text-brandNavy text-xs font-extrabold px-3.5 py-1 rounded-full shadow">Most Popular</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider bg-amber-50 text-amber-800 px-3 py-1 rounded-full">21 Days Package</span>
+                        <h3 class="font-heading font-extrabold text-2xl text-brandNavy mt-4">Silver Walking-Distance Package</h3>
+                        <p class="text-xs text-slate-500 mt-1">3-Star / 4-Star Hotels within 350m–500m of Haram</p>
+                        <ul class="mt-6 space-y-3 text-sm text-slate-700 border-t border-slate-100 pt-5">
+                            <li><i class="fa-solid fa-circle-check text-brandGold mr-2"></i> Return Direct Flight + Umrah Visa</li>
+                            <li><i class="fa-solid fa-circle-check text-brandGold mr-2"></i> 10 Nights Makkah (Walking Distance)</li>
+                            <li><i class="fa-solid fa-circle-check text-brandGold mr-2"></i> 10 Nights Madinah (Near Masjid-e-Nabawi)</li>
+                            <li><i class="fa-solid fa-circle-check text-brandGold mr-2"></i> Private GMC / Hiace Transport Option</li>
+                            <li><i class="fa-solid fa-circle-check text-brandGold mr-2"></i> Guided Ziyarat &amp; 24/7 On-Ground Support</li>
+                        </ul>
+                    </div>
+                    <button onclick="openBookingModal('21 Days Silver Walking-Distance Umrah', 'With Return Ticket & Walking Distance Hotels')" class="mt-8 w-full bg-brandNavy hover:bg-brandBlue text-white font-bold text-sm py-3.5 rounded-xl transition-colors">
+                        Request Silver Rate
+                    </button>
+                </div>
+
+                <!-- Gold 5-Star -->
+                <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm card-lift flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider bg-blue-50 text-brandBlue px-3 py-1 rounded-full">Customized VIP</span>
+                        <h3 class="font-heading font-extrabold text-2xl text-brandNavy mt-4">5-Star Haram View Executive</h3>
+                        <p class="text-xs text-slate-500 mt-1">Clock Tower / Jabal Omar &amp; Anwar Al Madinah</p>
+                        <ul class="mt-6 space-y-3 text-sm text-slate-700 border-t border-slate-100 pt-5">
+                            <li><i class="fa-solid fa-circle-check text-brandBlue mr-2"></i> 0-Meter Haram Courtyard Hotels + Buffet Breakfast</li>
+                            <li><i class="fa-solid fa-circle-check text-brandBlue mr-2"></i> Haramain High-Speed Bullet Train Tickets</li>
+                            <li><i class="fa-solid fa-circle-check text-brandBlue mr-2"></i> Private Luxury GMC Yukon Transfers</li>
+                            <li><i class="fa-solid fa-circle-check text-brandBlue mr-2"></i> Flexible Stay Duration (7, 10, 14, or 28 Days)</li>
+                            <li><i class="fa-solid fa-circle-check text-brandBlue mr-2"></i> Saudia / Emirates / Qatar Airways Flights</li>
+                        </ul>
+                    </div>
+                    <button onclick="openBookingModal('5-Star Haram View Executive Umrah', 'Custom VIP Package with Haramain Train')" class="mt-8 w-full bg-brandNavy hover:bg-brandBlue text-white font-bold text-sm py-3.5 rounded-xl transition-colors">
+                        Customize VIP Umrah
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ========================================================================= -->
+    <!-- PAGE 5: HOTELS, HOLIDAY TOUR PACKAGES & BUS OPERATORS                     -->
+    <!-- ========================================================================= -->
+    <main id="page-holidays" class="page-section py-12 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-10">
+                <span class="text-xs font-bold uppercase tracking-widest text-brandCrimson">Worldwide Stays &amp; Holiday Tours</span>
+                <h1 class="font-heading font-extrabold text-3xl sm:text-4xl text-brandNavy mt-1">
+                    Hotel &amp; Resort Reservations, Tour Packages &amp; Bus Tickets
+                </h1>
+            </div>
+
+            <!-- Holiday Tour Packages Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm card-lift">
+                    <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&w=600&q=80" alt="Maldives Tour Package" class="w-full h-48 object-cover" onerror="this.src='https://placehold.co/600x400/0B1E45/FFFFFF?text=Maldives+Tour'">
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-brandCrimson uppercase">5 Days / 4 Nights</span>
+                        <h3 class="font-heading font-bold text-xl text-brandNavy mt-1">Maldives Tour Package</h3>
+                        <p class="text-xs text-slate-600 mt-2">Beachfront resort stay, speedboat airport transfers, daily breakfast &amp; water activities.</p>
+                        <button onclick="openBookingModal('Maldives Tour Package', '5 Days / 4 Nights Resort & Transfers')" class="mt-4 w-full bg-brandBlue hover:bg-brandNavy text-white font-bold text-xs py-3 rounded-xl">Get Package Details</button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm card-lift">
+                    <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=600&q=80" alt="Dubai Family Tour" class="w-full h-48 object-cover" onerror="this.src='https://placehold.co/600x400/0B1E45/FFFFFF?text=Dubai+Holiday'">
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-brandBlue uppercase">5 Days / 4 Nights</span>
+                        <h3 class="font-heading font-bold text-xl text-brandNavy mt-1">Dubai &amp; Abu Dhabi Explorer</h3>
+                        <p class="text-xs text-slate-600 mt-2">UAE Visa, 4-star hotel, Desert Safari with BBQ dinner, Marina Dhow Cruise &amp; Burj Khalifa tour.</p>
+                        <button onclick="openBookingModal('Dubai & Abu Dhabi Holiday Package', 'Visa + Hotel + Desert Safari + Tours')" class="mt-4 w-full bg-brandBlue hover:bg-brandNavy text-white font-bold text-xs py-3 rounded-xl">Get Package Details</button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm card-lift">
+                    <img src="https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=600&q=80" alt="Hunza & Skardu Northern Pakistan" class="w-full h-48 object-cover" onerror="this.src='https://placehold.co/600x400/0B1E45/FFFFFF?text=Hunza+Skardu'">
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-emerald-600 uppercase">6 Days / 5 Nights</span>
+                        <h3 class="font-heading font-bold text-xl text-brandNavy mt-1">Hunza, Skardu &amp; Swat Tours</h3>
+                        <p class="text-xs text-slate-600 mt-2">Domestic Pakistan honeymoon &amp; family luxury resorts, private Prado/Coaster &amp; guided sightseeing.</p>
+                        <button onclick="openBookingModal('Northern Pakistan Tour (Hunza/Skardu)', 'Luxury Resort & Private Transport')" class="mt-4 w-full bg-brandBlue hover:bg-brandNavy text-white font-bold text-xs py-3 rounded-xl">Get Package Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Top Bus Operators & Intercity Tickets (Matching Screenshot) -->
+            <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+                    <div>
+                        <h2 class="font-heading font-extrabold text-xl text-brandNavy">Top Bus Operators &amp; Online Bus Tickets</h2>
+                        <p class="text-xs text-slate-500 mt-1">Intercity executive bus bookings across Pakistan</p>
+                    </div>
+                    <button onclick="openBookingModal('Online Intercity Bus Ticket', 'Daewoo, Faisal Movers, Kainat, Niazi, Bilal, Skyways')" class="bg-brandNavy text-white text-xs font-bold px-4 py-2.5 rounded-xl">
+                        Book Bus Seat
+                    </button>
+                </div>
+                <div class="flex flex-wrap gap-3">
+                    <span class="px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-brandBlue font-bold text-sm">Daewoo Express</span>
+                    <span class="px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-brandBlue font-bold text-sm">Faisal Movers</span>
+                    <span class="px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-brandBlue font-bold text-sm">Kainat Travels</span>
+                    <span class="px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-brandBlue font-bold text-sm">Niazi Express</span>
+                    <span class="px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-brandBlue font-bold text-sm">Bilal Travels</span>
+                    <span class="px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-brandBlue font-bold text-sm">Skyways</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ========================================================================= -->
+    <!-- PAGE 6: ABOUT & OFFICIAL SECP / FBR CREDENTIALS                           -->
+    <!-- ========================================================================= -->
+    <main id="page-about" class="page-section py-12 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                <!-- Left Profile -->
+                <div class="lg:col-span-6 bg-white rounded-3xl p-8 sm:p-10 border border-slate-200 shadow-sm space-y-5">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brandBlue">Corporate Profile</span>
+                    <h1 class="font-heading font-extrabold text-3xl text-brandNavy">
+                        Al Fakhar Visa Services (SMC-Private) Limited
+                    </h1>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        <strong>Al Fakhar Visa Services (SMC-Private) Limited</strong> is a legally incorporated travel, ticketing, and visa consultancy company registered with the <strong>Securities and Exchange Commission of Pakistan (SECP)</strong> and the <strong>Federal Board of Revenue (FBR)</strong>.
+                    </p>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        Headquartered in Federal B Area, Block 5, Karachi, we serve individual travellers, families, religious pilgrims, and corporate enterprises with transparent airfare ticketing, GCC &amp; worldwide visit visas, Umrah packages, hotel reservations, travel insurance, and compliant embassy file preparation.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 pt-3">
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                            <p class="font-heading font-extrabold text-xl text-brandBlue">0271734</p>
+                            <p class="text-xs text-slate-500 mt-0.5">SECP Incorporation No.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                            <p class="font-heading font-extrabold text-xl text-emerald-600">F261199</p>
+                            <p class="text-xs text-slate-500 mt-0.5">FBR Taxpayer Reg No.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Official Legal Registration Certificates Summary -->
+                <div class="lg:col-span-6 space-y-6">
+                    <!-- SECP Certificate Card -->
+                    <div class="bg-white rounded-3xl p-7 border-2 border-brandNavy/15 shadow-sm">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-2xl bg-brandNavy text-brandGold flex items-center justify-center">
+                                    <i class="fa-solid fa-landmark text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-heading font-bold text-lg text-brandNavy">SECP Certificate of Incorporation</h3>
+                                    <p class="text-xs text-slate-500">Under Section 16 of the Companies Act, 2017 (XIX of 2017)</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-bold bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full">Verified</span>
+                        </div>
+                        <div class="bg-slate-50 rounded-2xl p-4 space-y-2 text-xs sm:text-sm border border-slate-200/80">
+                            <div class="flex justify-between"><span class="text-slate-500">Company Name:</span> <strong class="text-brandNavy text-right">AL FAKHAR VISA SERVICES (SMC-PRIVATE) LIMITED</strong></div>
+                            <div class="flex justify-between"><span class="text-slate-500">Corporate Unique ID (CUIN):</span> <strong class="text-brandBlue">0271734</strong></div>
+                            <div class="flex justify-between"><span class="text-slate-500">Date of Incorporation:</span> <strong class="text-slate-800">21-Oct-2024 (Islamabad)</strong></div>
+                            <div class="flex justify-between"><span class="text-slate-500">Company Type:</span> <strong class="text-slate-800">Single Member Company (Limited by Shares)</strong></div>
+                        </div>
+                    </div>
+
+                    <!-- FBR Taxpayer Certificate Card -->
+                    <div class="bg-white rounded-3xl p-7 border-2 border-brandBlue/15 shadow-sm">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-2xl bg-brandBlue text-white flex items-center justify-center">
+                                    <i class="fa-solid fa-file-contract text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-heading font-bold text-lg text-brandNavy">FBR Taxpayer Registration Certificate</h3>
+                                    <p class="text-xs text-slate-500">Federal Board of Revenue • Government of Pakistan</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-bold bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full">Active</span>
+                        </div>
+                        <div class="bg-slate-50 rounded-2xl p-4 space-y-2 text-xs sm:text-sm border border-slate-200/80">
+                            <div class="flex justify-between"><span class="text-slate-500">FBR Registration No.:</span> <strong class="text-brandBlue">F261199</strong></div>
+                            <div class="flex justify-between"><span class="text-slate-500">Tax Office:</span> <strong class="text-slate-800">CTO KARACHI</strong></div>
+                            <div class="flex justify-between"><span class="text-slate-500">Registered Address:</span> <strong class="text-slate-800 text-right">P/60, 2nd Floor, Federal B Area, Block 5, Karachi</strong></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ========================================================================= -->
+    <!-- PAGE 7: CONTACT & TRAVEL INQUIRY FORM (INSPIRED BY SCREENSHOT)            -->
+    <!-- ========================================================================= -->
+    <main id="page-contact" class="page-section py-12 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-brandCrimson">24/7 Travel &amp; Visa Desk</span>
+                <h1 class="font-heading font-extrabold text-3xl sm:text-4xl text-brandNavy mt-1">
+                    Contact Al Fakhar Visa Services
+                </h1>
+                <p class="text-slate-600 text-sm sm:text-base mt-2">
+                    Visit our Karachi office or send your travel details below for an immediate response on WhatsApp &amp; Email.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Left Contact Info & Map (5 Cols) -->
+                <div class="lg:col-span-5 space-y-5">
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-4">
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-brandNavy text-white flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading font-bold text-base text-brandNavy">Karachi Head Office</h3>
+                                <p class="text-sm text-slate-600 mt-0.5">P/60, 2nd Floor, Federal B Area, Block 5, Karachi, Pakistan</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 pt-3 border-t border-slate-100">
+                            <div class="w-11 h-11 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading font-bold text-base text-brandNavy">Phone &amp; WhatsApp Helplines</h3>
+                                <a href="https://wa.me/923049842925" target="_blank" class="block text-sm font-bold text-brandBlue hover:underline mt-0.5">+92 304 9842925</a>
+                                <a href="https://wa.me/923049841791" target="_blank" class="block text-sm font-bold text-brandBlue hover:underline mt-0.5">+92 304 9841791</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 pt-3 border-t border-slate-100">
+                            <div class="w-11 h-11 rounded-xl bg-brandCrimson text-white flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading font-bold text-base text-brandNavy">Official Email</h3>
+                                <a href="mailto:Fakhar.eth@gmail.com" class="block text-sm font-semibold text-slate-700 hover:text-brandBlue mt-0.5">Fakhar.eth@gmail.com</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Embedded Map of Federal B Area Block 5, Karachi -->
+                    <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm h-64">
+                        <iframe
+                            title="Al Fakhar Visa Services Karachi Location"
+                            src="https://www.google.com/maps?q=Federal+B+Area+Block+5+Karachi+Pakistan&output=embed"
+                            class="w-full h-full border-0"
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Right Travel Inquiry Form (Matching Screenshot Design - 7 Cols) -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-lg">
+                    <h2 class="font-heading font-extrabold text-2xl text-brandNavy mb-6">Send Your Travel / Visa Inquiry</h2>
+                    <form id="main-inquiry-form" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Your Name *</label>
+                                <input type="text" id="inq-name" required placeholder="Your Full Name" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brandBlue">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Your Email</label>
+                                <input type="email" id="inq-email" placeholder="Your Email Address" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brandBlue">
+                            </div>
+                        </div>
+
+                        <!-- Pakistan +92 Phone Row (Matching Screenshot) -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Phone / WhatsApp (+92) *</label>
+                                <div class="flex">
+                                    <span class="inline-flex items-center gap-1.5 px-3.5 rounded-l-xl border border-r-0 border-slate-300 bg-slate-50 text-sm font-bold text-slate-700">
+                                        🇵🇰 +92
+                                    </span>
+                                    <input type="tel" id="inq-phone" required placeholder="300 1234567" class="w-full px-4 py-3 rounded-r-xl border border-slate-300 text-sm focus:outline-none focus:border-brandBlue">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Where do you want to travel? *</label>
+                                <input type="text" id="inq-dest" required placeholder="e.g. Dubai, Saudi Umrah, UK, Baku" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brandBlue">
+                            </div>
+                        </div>
+
+                        <!-- When do you want to travel (DD / MM / YYYY) + Travellers (Matching Screenshot) -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">When do you want to travel?</label>
+                                <div class="grid grid-cols-3 gap-2">
+                                    <input type="text" id="inq-dd" maxlength="2" placeholder="DD" class="px-3 py-3 rounded-xl border border-slate-300 text-sm text-center focus:outline-none focus:border-brandBlue">
+                                    <input type="text" id="inq-mm" maxlength="2" placeholder="MM" class="px-3 py-3 rounded-xl border border-slate-300 text-sm text-center focus:outline-none focus:border-brandBlue">
+                                    <input type="text" id="inq-yyyy" maxlength="4" placeholder="YYYY" class="px-3 py-3 rounded-xl border border-slate-300 text-sm text-center focus:outline-none focus:border-brandBlue">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">How many people will travel?</label>
+                                <input type="text" id="inq-pax" placeholder="e.g. 2 Adults, 1 Child" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brandBlue">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 mb-1">Enter your message *</label>
+                            <textarea id="inq-msg" rows="3" required placeholder="Tell us about your visa, flight ticket, Umrah, or hotel requirements..." class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brandBlue"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-[#F97316] hover:bg-brandNavy text-white font-bold text-base py-4 rounded-xl shadow-lg transition-all flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>Send Message &amp; Open WhatsApp</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ==================== CORPORATE FOOTER ==================== -->
+    <footer class="bg-brandDark text-slate-300 pt-14 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-slate-800">
+                <div class="md:col-span-5 space-y-3">
+                    <h3 class="font-heading font-extrabold text-xl text-white">
+                        Al Fakhar Visa Services <span class="text-brandGold text-sm">(SMC-Private) Limited</span>
+                    </h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        SECP Incorporated (No. 0271734) &amp; FBR Registered (NTN: F261199) Travel &amp; Visa Consultancy Firm in Karachi, Pakistan.
+                    </p>
+                    <p class="text-xs text-slate-300">
+                        <i class="fa-solid fa-location-dot text-brandCrimson mr-1.5"></i> P/60, 2nd Floor, Federal B Area, Block 5, Karachi, Pakistan
+                    </p>
+                    <p class="text-xs text-slate-300">
+                        <i class="fa-solid fa-phone text-emerald-400 mr-1.5"></i> +92 304 9842925 | +92 304 9841791
+                    </p>
+                    <p class="text-xs text-slate-300">
+                        <i class="fa-solid fa-envelope text-sky-400 mr-1.5"></i> Fakhar.eth@gmail.com
+                    </p>
+                </div>
+
+                <div class="md:col-span-3 space-y-2">
+                    <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider">Website Pages</h4>
+                    <ul class="space-y-1.5 text-xs">
+                        <li><button onclick="navigateTo('home')" class="hover:text-sky-400">Home &amp; Fare Search</button></li>
+                        <li><button onclick="navigateTo('visas')" class="hover:text-sky-400">Visit Visas &amp; File Prep</button></li>
+                        <li><button onclick="navigateTo('flights')" class="hover:text-sky-400">Flights &amp; Partner Airlines</button></li>
+                        <li><button onclick="navigateTo('umrah')" class="hover:text-sky-400">Umrah Packages</button></li>
+                        <li><button onclick="navigateTo('holidays')" class="hover:text-sky-400">Hotels, Tours &amp; Bus Tickets</button></li>
+                        <li><button onclick="navigateTo('about')" class="hover:text-sky-400">About &amp; SECP/FBR Certificates</button></li>
+                        <li><button onclick="navigateTo('contact')" class="hover:text-sky-400">Contact &amp; Inquiry</button></li>
+                    </ul>
+                </div>
+
+                <div class="md:col-span-4 space-y-2">
+                    <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider">Core Services</h4>
+                    <ul class="space-y-1.5 text-xs text-slate-400">
+                        <li>• International &amp; Domestic Flights Tickets</li>
+                        <li>• Visit Visas GCC Countries &amp; Worldwide</li>
+                        <li>• Umrah Packages &amp; Ziyarat Tours</li>
+                        <li>• File Preparation &amp; Travel Documents Advice</li>
+                        <li>• Hotel &amp; Resort Reservation</li>
+                        <li>• Corporate &amp; Group Travels &amp; Travel Insurance</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+                <p>&copy; 2026 Al Fakhar Visa Services (SMC-Private) Limited. All Rights Reserved.</p>
+                <p>SECP Reg: 0271734 • FBR Reg: F261199 • Karachi, Pakistan</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== FLOATING WHATSAPP QUICK-CHAT BUTTON ==================== -->
+    <a href="https://wa.me/923049842925?text=Assalam-o-Alaikum%20Al%20Fakhar%20Visa%20Services,%20I%20would%20like%20to%20inquire%20about%20flights%20/%20visa%20services."
+       target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Chat"
+       class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white flex items-center justify-center shadow-2xl wa-ring transition-transform hover:scale-110 group">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+        <span class="hidden sm:block absolute right-16 bg-brandNavy text-white text-xs font-bold px-3.5 py-2 rounded-xl shadow-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
+            Chat on WhatsApp (+92 304 9842925)
+        </span>
+    </a>
+
+    <!-- ==================== INTERACTIVE BOOKING / QUOTE MODAL ==================== -->
+    <div id="booking-modal" class="hidden fixed inset-0 z-50 bg-brandDark/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative animate-fadeIn">
+            <button onclick="closeBookingModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brandCrimson">Al Fakhar Visa Services Desk</span>
+            <h3 id="modal-title" class="font-heading font-extrabold text-xl text-brandNavy mt-1">Request Instant Quote</h3>
+            <p id="modal-subtitle" class="text-xs text-slate-500 mt-1">Fill in your details to connect directly with our consultant.</p>
+
+            <form id="modal-form" class="mt-5 space-y-3.5">
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Full Name *</label>
+                    <input type="text" id="m-name" required placeholder="Enter your name" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brandBlue">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Phone / WhatsApp Number *</label>
+                    <input type="tel" id="m-phone" required placeholder="+92 300 0000000" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brandBlue">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Travel Date / Notes</label>
+                    <input type="text" id="m-notes" placeholder="Preferred date or number of passengers" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brandBlue">
+                </div>
+                <button type="submit" class="w-full bg-emerald-600 hover:bg-brandNavy text-white font-bold text-sm py-3.5 rounded-xl shadow-md transition-colors flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Send Quote Request on WhatsApp</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT NAVIGATION & INTERACTIVITY ==================== -->
+    <script>
+        // 1. 7-Page SPA Router
+        function navigateTo(pageId) {
+            // Hide all pages
+            document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('active'));
+            // Show target page
+            const target = document.getElementById('page-' + pageId);
+            if (target) {
+                target.classList.add('active');
+            }
+            // Update active nav highlight
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                if (btn.dataset.nav === pageId) {
+                    btn.classList.add('nav-link-active');
+                } else {
+                    btn.classList.remove('nav-link-active');
+                }
+            });
+            // Close mobile drawer if open
+            const drawer = document.getElementById('mobile-drawer');
+            if (!drawer.classList.contains('hidden')) {
+                drawer.classList.add('hidden');
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Mobile Drawer Toggle
+        document.getElementById('mobile-toggle').addEventListener('click', () => {
+            document.getElementById('mobile-drawer').classList.toggle('hidden');
+        });
+
+        // 2. Hero Search Widget Interactivity
+        let currentSearchService = 'Flights';
+        function setSearchTab(serviceName, btnEl) {
+            currentSearchService = serviceName;
+            document.getElementById('active-search-badge').textContent = 'Searching: ' + serviceName;
+            document.querySelectorAll('.search-cat-btn div').forEach(box => {
+                box.className = 'w-14 h-14 rounded-2xl bg-white/15 hover:bg-white/25 text-white border border-white/15 flex items-center justify-center transition-all';
+            });
+            btnEl.querySelector('div').className = 'w-14 h-14 rounded-2xl bg-white text-brandNavy flex items-center justify-center shadow-lg transition-all';
+        }
+
+        function setTripType(btn) {
+            document.querySelectorAll('.trip-type-btn').forEach(b => {
+                b.className = 'trip-type-btn text-slate-600 font-semibold text-xs sm:text-sm px-4 py-2 rounded-lg hover:text-brandNavy';
+            });
+            btn.className = 'trip-type-btn bg-white text-brandBlue font-bold text-xs sm:text-sm px-4 py-2 rounded-lg shadow-sm';
+        }
+
+        function swapLocations() {
+            const fromInput = document.getElementById('search-from');
+            const toInput = document.getElementById('search-to');
+            const temp = fromInput.value;
+            fromInput.value = toInput.value;
+            toInput.value = temp;
+        }
+
+        function triggerSearchQuote() {
+            const from = document.getElementById('search-from').value || 'Karachi';
+            const to = document.getElementById('search-to').value || 'Dubai';
+            const date = document.getElementById('search-date').value || 'Flexible Date';
+            const pax = document.getElementById('search-travellers').value;
+            const cabin = document.getElementById('search-class').value;
+            openBookingModal(
+                `${currentSearchService} Quote: ${from} to ${to}`,
+                `Date: ${date} | ${pax} | ${cabin}`
+            );
+        }
+
+        // 3. Visa Country Filter
+        function filterVisas(region, btn) {
+            document.querySelectorAll('.visa-filter-btn').forEach(b => {
+                b.className = 'visa-filter-btn bg-white text-slate-700 border border-slate-200 font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl hover:bg-slate-100';
+            });
+            btn.className = 'visa-filter-btn bg-brandBlue text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-sm';
+
+            document.querySelectorAll('.visa-card').forEach(card => {
+                if (region === 'all' || card.dataset.region === region) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // 4. Booking Modal & Direct WhatsApp Forwarding
+        let selectedSubject = '';
+        function openBookingModal(title, subtitle) {
+            selectedSubject = title + ' (' + subtitle + ')';
+            document.getElementById('modal-title').textContent = title;
+            document.getElementById('modal-subtitle').textContent = subtitle;
+            document.getElementById('booking-modal').classList.remove('hidden');
+        }
+
+        function closeBookingModal() {
+            document.getElementById('booking-modal').classList.add('hidden');
+        }
+
+        document.getElementById('modal-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('m-name').value.trim();
+            const phone = document.getElementById('m-phone').value.trim();
+            const notes = document.getElementById('m-notes').value.trim();
+            const text = encodeURIComponent(
+                `Assalam-o-Alaikum Al Fakhar Visa Services,\n*Inquiry:* ${selectedSubject}\n*Name:* ${name}\n*Phone:* ${phone}\n*Details:* ${notes}`
+            );
+            window.open(`https://wa.me/923049842925?text=${text}`, '_blank');
+            closeBookingModal();
+        });
+
+        // 5. Contact Page Main Inquiry Form -> Direct WhatsApp
+        document.getElementById('main-inquiry-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('inq-name').value.trim();
+            const email = document.getElementById('inq-email').value.trim();
+            const phone = '+92 ' + document.getElementById('inq-phone').value.trim();
+            const dest = document.getElementById('inq-dest').value.trim();
+            const dd = document.getElementById('inq-dd').value.trim();
+            const mm = document.getElementById('inq-mm').value.trim();
+            const yyyy = document.getElementById('inq-yyyy').value.trim();
+            const pax = document.getElementById('inq-pax').value.trim();
+            const msg = document.getElementById('inq-msg').value.trim();
+
+            const travelDate = (dd && mm && yyyy) ? `${dd}/${mm}/${yyyy}` : 'Not specified';
+            const waMessage = encodeURIComponent(
+                `Assalam-o-Alaikum Al Fakhar Visa Services,\n*New Website Inquiry*\n• *Name:* ${name}\n• *Phone:* ${phone}\n• *Email:* ${email || 'N/A'}\n• *Destination:* ${dest}\n• *Travel Date:* ${travelDate}\n• *Travellers:* ${pax || '1'}\n• *Message:* ${msg}`
+            );
+            window.open(`https://wa.me/923049842925?text=${waMessage}`, '_blank');
+        });
+    </script>
+</body>
+</html>
